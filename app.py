@@ -42,7 +42,8 @@ def home():
     </head>
     <body style="font-family:Arial; margin:40px">
 
-        <h1>Student Task Tracker</h1>
+        <h1>Student Task Tracker - Version 2</h1>
+        <p>Welcome! Manage your daily tasks efficiently.</p>
 
         <form method="post">
             <input name="task" placeholder="Enter a task" required>
